@@ -1,0 +1,28 @@
+pHook - Deadline License
+Copyright (c) 2026 puredevboss. All rights reserved.
+
+This software ("pHook - Deadline", the "Software") is owned by puredevboss.
+
+You may load and run the Software for your own personal use.
+
+Without the prior written permission of puredevboss, you may NOT, in whole or
+in part:
+  - reproduce, copy, or republish the Software;
+  - distribute, share, sublicense, rent, lease, or otherwise make the Software
+    available to any third party;
+  - sell, resell, or offer the Software for sale or for any other
+    consideration;
+  - create or distribute derivative works based on the Software.
+
+Credit to the original author (puredevboss) must remain visible in any
+permitted use -- the header comment in main.lua and the author line in the UI
+tab must not be removed. The Software contains defensive watermarks; stripping
+or altering them is a violation of this license and will degrade behavior.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
